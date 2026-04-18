@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>discord.gg/EHZYtduFm2</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            background: url('https://i.pinimg.com/originals/10/f5/58/10f558763a9846004ce1c39a5e6dc44b.gif') no-repeat center center fixed;
+            background-size: cover;
+            font-family: 'Courier New', Courier, monospace;
+            color: #f5f4f4;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            flex-direction: column;
+            text-align: center;
+        }
+
+        .image-container img {
+            width: 200px;
+            height: auto;
+            border: 1px solid #eeeeee;
+            border-radius: 7.5px;
+            box-shadow: 0 0 15px rgba(255, 1, 1, 0.7);
+        }
+
+        .info {
+            margin-top: 10px;
+            font-size: 1.5em;
+            color: #c300ff;
+            text-shadow: 0px 0px 8px #ff7ce3, 0px 0px 7px #ff5aba, 0px 0px 15px #ff0000;
+            letter-spacing: 2.5px;
+            white-space: pre-wrap;
+        }
+
+        .text {
+            margin-top: 5px;
+            font-size: 3em;
+            color: #ff0000;
+            text-shadow: 0px 0px 8px #ff0000, 0px 0px 10px #ff0000, 0px 0px 15px #ff0000;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="image-container">
+        <img src="https://i.pinimg.com/originals/1b/69/6e/1b696e6223a536bb4fac414c16a0f72e.gif" alt="Discord Image">
+    </div>
+
+    <audio autoplay loop>
+        <source src="aa.mp3" type="audio/mpeg">
+        Your browser does not support the audio element.
+    </audio>
+
+    <div class="text">𝐇𝐚𝐜𝐤𝐞𝐝 𝐁𝐲 [ 𝐀𝐖𝐒 ]  </div>
+
+    <div class="info" id="ip-info">
+        <strong>IP:</strong> <span id="ip"></span><br>
+        <span><strong>City:</strong> <span id="city"></span></span><br>
+        <span><strong>Region:</strong> <span id="region"></span></span><br>
+        <span><strong>Country:</strong> <span id="country"></span></span><br>
+        <span><strong>Location:</strong> <span id="loc"></span></span><br>
+        <span><strong>Organization:</strong> <span id="org"></span></span><br>
+        <span><strong>Timezone:</strong> <span id="timezone"></span></span>
+    </div>
+
+    <div class="text">حمايتك ضعيفه يحبيبي </div>
+
+    <script>
+        fetch('https://ipinfo.io/json')
+            .then(response => response.json())
+            .then(data => {
+                delete data.readme;
+                const infoDiv = document.getElementById('ip-info');
+                infoDiv.textContent = JSON.stringify(data, null, 2);
+            });
+    </script>
+
+</body>
+</html>
